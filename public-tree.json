@@ -35,8 +35,14 @@
     "portfolio/projects/evidence-review/rubrics/evidence-quality.yaml",
     "portfolio/workspace.yaml",
     "public-tree.json",
+    "scene-package/README.md",
+    "scene-package/fixtures/building.json",
+    "scene-package/fixtures/parcel.json",
+    "scene-package/index.json",
+    "scene-package/scene-package.mjs",
     "scripts/check-public-tree.mjs",
     "scripts/verify-demo-assets.mjs",
-    "test/examples.test.js"
+    "test/examples.test.js",
+    "test/scene-package.test.js"
   ]
 }

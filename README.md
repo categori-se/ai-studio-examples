@@ -69,6 +69,16 @@ The hosted tour runs entirely in the browser using synthetic files and mock assi
 
 The tests recompute every file digest and reject a broken transition. In particular, a successful workflow string is insufficient: the browser marks a project released only when the exact document set, evaluation, human decision, artifact, release record, and read-only handoff agree.
 
+## Shared physical assets with separate occupancy views
+
+The [scene-package recipe](./scene-package/) adds a small fictional building and
+parcel example for spatial projects. Two occupants share immutable, digest-bound
+physical assets while retaining separate address evidence, view frames and visitor
+coordinates. Evidence for height, roof form, facade and freshness stays distinct
+from the footprint. Its dependency-free loader and tests demonstrate lazy views,
+strict full-number matching and unresolved ambiguous points. This example-specific
+shape does not add a Core or Contracts schema or alter the released browser demo.
+
 ## What is public, and what a managed service adds
 
 The public code is useful by itself. Individuals and teams can copy, adapt, validate, run, and self-host the contracts, local workflow, synthetic portfolio, and static demo without a hosted account.

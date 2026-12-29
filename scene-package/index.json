@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "notice": "Fictional deterministic example; no real business, source or property.",
+  "assets": {
+    "synthetic:structure:block-a": {
+      "path": "fixtures/building.json",
+      "sha256": "0268f39c6fbf8f9f71e18f7e8e6c7014e7d9480ac0ecf39741806bc285d92f3d",
+      "kind": "building"
+    },
+    "synthetic:parcel:lot-a": {
+      "path": "fixtures/parcel.json",
+      "sha256": "5b800300fe1cff4a3efc7eed6343cd8924f8ccdd4b47357c9b7ac1584bedeb85",
+      "kind": "parcel"
+    }
+  },
+  "occupancies": {
+    "synthetic:occupancy:cafe": {
+      "id": "synthetic:occupancy:cafe",
+      "address": {
+        "fullNumber": "48A",
+        "streetName": "Example Street",
+        "town": "Example"
+      },
+      "buildingRef": "synthetic:structure:block-a",
+      "parcelRef": "synthetic:parcel:lot-a",
+      "association": {
+        "kind": "synthetic-exact-address-in-single-roof",
+        "sourceId": "synthetic-address-points",
+        "sourcePointId": "point-cafe"
+      },
+      "visitingStatus": "public",
+      "visitorCoord": [
+        0.0001,
+        0
+      ],
+      "frame": {
+        "horizontalCrs": "EPSG:3857",
+        "units": "projected metres",
+        "x": "east",
+        "z": "south",
+        "originWgs84": [
+          0.0001,
+          5e-05
+        ]
+      }
+    },
+    "synthetic:occupancy:workshop": {
+      "id": "synthetic:occupancy:workshop",
+      "address": {
+        "fullNumber": "48B",
+        "streetName": "Example Street",
+        "town": "Example"
+      },
+      "buildingRef": "synthetic:structure:block-a",
+      "parcelRef": "synthetic:parcel:lot-a",
+      "association": {
+        "kind": "synthetic-exact-address-in-single-roof",
+        "sourceId": "synthetic-address-points",
+        "sourcePointId": "point-workshop"
+      },
+      "visitingStatus": "contact-only",
+      "visitorCoord": null,
+      "frame": {
+        "horizontalCrs": "EPSG:3857",
+        "units": "projected metres",
+        "x": "east",
+        "z": "south",
+        "originWgs84": [
+          0,
+          0
+        ]
+      }
+    }
+  }
+}
