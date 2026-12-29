@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "synthetic:structure:block-a",
+  "crs": "EPSG:4326",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0.0002,
+          0
+        ],
+        [
+          0.0002,
+          0.0001
+        ],
+        [
+          0,
+          0.0001
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    ]
+  },
+  "source": {
+    "id": "synthetic-roof-survey",
+    "structureId": "block-a",
+    "edition": "example-1",
+    "uri": "https://example.invalid/scene-package/roof-survey"
+  },
+  "evidence": {
+    "horizontal": {
+      "status": "synthetic-source-outline",
+      "sourceId": "synthetic-roof-survey"
+    },
+    "height": {
+      "status": "unknown",
+      "metres": null,
+      "sourceId": null
+    },
+    "roofForm": {
+      "status": "unknown",
+      "sourceId": null
+    },
+    "facade": {
+      "status": "unreviewed",
+      "sourceId": null
+    },
+    "freshness": {
+      "status": "unverified",
+      "asOf": null
+    }
+  },
+  "displayParameters": {
+    "heightMetres": 4,
+    "roofForm": "flat",
+    "basis": "Fictional display parameters; no measured height or roof-form claim."
+  },
+  "kind": "building"
+}

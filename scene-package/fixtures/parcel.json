@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "synthetic:parcel:lot-a",
+  "crs": "EPSG:4326",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -5e-05,
+          -5e-05
+        ],
+        [
+          0.00025,
+          -5e-05
+        ],
+        [
+          0.00025,
+          0.00015
+        ],
+        [
+          -5e-05,
+          0.00015
+        ],
+        [
+          -5e-05,
+          -5e-05
+        ]
+      ]
+    ]
+  },
+  "source": {
+    "id": "synthetic-parcel-survey",
+    "parcelId": "lot-a",
+    "edition": "example-1",
+    "uri": "https://example.invalid/scene-package/parcel-survey"
+  },
+  "evidence": {
+    "horizontal": {
+      "status": "synthetic-source-outline",
+      "sourceId": "synthetic-parcel-survey"
+    },
+    "freshness": {
+      "status": "unverified",
+      "asOf": null
+    }
+  },
+  "kind": "parcel"
+}
